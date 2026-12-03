@@ -177,4 +177,4 @@ np.savez("model.npz", W=W, B=B)
 
 ## Author
 
-[Your name] - [date]
+Mahaman Malam Issa Abdoul-Nasser - 03/12/2026
